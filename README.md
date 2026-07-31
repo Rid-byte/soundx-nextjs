@@ -1,36 +1,63 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# SoundX
 
-## Getting Started
+A full-stack web application built with Next.js, React, and MongoDB/MySQL, featuring user authentication, an admin analytics dashboard, and dynamic content pages.
 
-First, run the development server:
+**Live project:** [http://43.204.239.227:3002/](http://43.204.239.227:3002/)
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+## 🚀 Features
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+### User Features
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+* User registration and login with JWT-based authentication
+* Secure password storage with bcrypt hashing
+* SMS notifications / OTP verification via Twilio
+* Markdown-driven content pages (blog/articles)
+* Responsive, animated UI with smooth page transitions
+* Image/carousel sliders for showcasing content
+* Downloadable/exportable page snapshots (via HTML-to-canvas export)
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+### Admin Panel
 
-## Learn More
+* Dashboard with analytics and data visualizations
+* Content management (create, edit, organize pages/posts)
+* User management
+* Activity and performance tracking via interactive charts
 
-To learn more about Next.js, take a look at the following resources:
+## 🛠️ Tech Stack
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+* **Framework:** Next.js 16 (App Router)
+* **Frontend:** React 19, TypeScript, Tailwind CSS 4
+* **Animation:** Framer Motion
+* **UI Components:** Lucide React (icons), Swiper (carousels)
+* **Charts/Analytics:** Chart.js
+* **Backend/Database:** MongoDB, MySQL (via `mysql2`)
+* **Authentication:** JWT (`jsonwebtoken`) + bcrypt (`bcryptjs`)
+* **Content Processing:** `react-markdown`, `remark-gfm`, `gray-matter`
+* **Web Scraping/Parsing:** Cheerio, Turndown (HTML-to-Markdown)
+* **Notifications:** Twilio (SMS)
+* **Tools:** npm, Git, ESLint
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## 💻 Technical Implementation
 
-## Deploy on Vercel
+**Architecture:** Next.js App Router with server-side rendering and API routes
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+**Key Components Built:**
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+* API routes for authentication, content, and data management
+* JWT-based session/auth middleware for protected routes
+* MongoDB and MySQL data layers for persistence
+* Reusable, animated React components styled with Tailwind CSS
+* Markdown content pipeline (frontmatter parsing + rendering)
+* Chart.js-powered admin dashboard for analytics
+* Twilio integration for SMS notifications
+
+**Code Quality:**
+
+* Written in TypeScript for type safety
+* ESLint enforced code standards
+* Secure authentication practices (hashed passwords, signed JWTs)
+* Clean, modular project structure separating UI, API, and data logic
+
+---
+
+Full source code available for review upon request.
